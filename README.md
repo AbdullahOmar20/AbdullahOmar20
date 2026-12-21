@@ -57,3 +57,7 @@ I build and maintain backend systems on **ASP.NET Core**: microservices, gRPC co
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdullahOmar20&show_icons=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=AbdullahOmar20&layout=compact" alt="Top languages" />
 </p>
+
+<p>
+<img src="https://streak-stats.demolab.com?user=AbdullahOmar20" alt="GitHub streak" />
+</p>
