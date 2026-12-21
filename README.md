@@ -1,37 +1,59 @@
 <h1 align="center">Hi 👋, I'm Abdullah Omar</h1>
-<h3 align="center">A passionate backend developer from Egypt</h3>
+<h3 align="center">Backend engineer · .NET microservices · Cairo, Egypt 🇪🇬</h3>
 
-- 🔭 I’m currently working on [Web Assembly Compiler](https://github.com/AbdullahOmar20/WACompiler.git)
+I build and maintain backend systems on **ASP.NET Core**: microservices, gRPC contracts, workflow engines and analytics gateways. I work at **UmranTech**.
 
-- 🌱 I’m currently learning **JavaScript/TypeScript, Angular**
+## 🔧 What I do day to day
 
-- 📝 I regularly write articles on [https://medium.com/@abdullahamer323](https://medium.com/@abdullahamer323)
+- Design and ship **.NET microservices** that talk over **gRPC** and REST
+- Own shared **NuGet packages**, such as versioned gRPC contracts and an observability package, and keep their consumers in sync
+- Wire up **observability** (logging, metrics, tracing) so services are debuggable in production
+- Build **workflow engines**, user management, compliance dashboards and analytics integrations (Cloudera Impala)
+- Run CI/CD through **Azure DevOps** and **Jenkins**, and work with **SQL Server**, **Redis** and **Docker**
 
-- 💬 Ask me about **ASP.NET Core**
+## 🌱 Currently
 
-- 📫 How to reach me **abdullahamer323@gmail.com**
+- 🐹 Learning **Go** through [Boot.dev](https://boot.dev). Projects: [Gator](https://github.com/AbdullahOmar20/gator), [Pokedex](https://github.com/AbdullahOmar20/Pokedex), [Chirpy](https://github.com/AbdullahOmar20/Chirpy), plus pub/sub with RabbitMQ, CI/CD and [Kubernetes](https://github.com/AbdullahOmar20/kubernetes-starter)
+- 🎄 Solving [Advent of Code](https://github.com/AbdullahOmar20/advent-of-code-2026) in C#
+- 🔭 Tinkering with a [WebAssembly compiler](https://github.com/AbdullahOmar20/WACompiler) in TypeScript
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1nCyqkh0Lr7mbixxPVZWna8lGKu0IHYL5/view?usp=drive_link](https://drive.google.com/file/d/1nCyqkh0Lr7mbixxPVZWna8lGKu0IHYL5/view?usp=drive_link)
+## 📦 Selected projects
 
-- ⚡ Fun fact **I train calisthenics 💪**
+| Project | What it is | Stack |
+|---|---|---|
+| [FitNet](https://github.com/AbdullahOmar20/FitNet) | E-commerce REST API with clean architecture, Generic Repository, Specification and Unit of Work patterns | ASP.NET, EF Core, SQLite, Redis |
+| [PlatformService](https://github.com/AbdullahOmar20/PlatformService) | Microservices practice project | C#, .NET |
+| [GradProject](https://github.com/AbdullahOmar20/GradProject) | Graduation project: PC-build recommendation system | ASP.NET + Python |
+| [SiganlRChatAPP](https://github.com/AbdullahOmar20/SiganlRChatAPP) | Real-time chat app | ASP.NET Core, SignalR |
+| [Countries](https://github.com/AbdullahOmar20/Countries) | Country and citizen management, built test-first | ASP.NET MVC, xUnit |
+| [StockApp](https://github.com/AbdullahOmar20/StockApp) | US stock dashboard using the Finnhub API | ASP.NET Core MVC |
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+## 🛠️ Tech
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/abdullah-omar-amer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/abdullah-omar-amer" height="30" width="40" /></a>
-<a href="https://instagram.com/abdullah.omar.20" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abdullah.omar.20" height="30" width="40" /></a>
-<a href="https://medium.com/@abdullahamer323" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@abdullahamer323" height="30" width="40" /></a>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt=".NET" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+<img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="SQL Server" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" width="40" height="40"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## 📫 Connect
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=AbdullahOmar20&show_icons=true&locale=en&layout=compact" alt="AbdullahOmar20" /></p>
+- 📝 Articles on [Medium](https://medium.com/@abdullahamer323)
+- 💼 [LinkedIn](https://linkedin.com/in/abdullah-omar-amer)
+- 📄 [My experience (CV)](https://drive.google.com/file/d/1nCyqkh0Lr7mbixxPVZWna8lGKu0IHYL5/view?usp=drive_link)
+- 💬 Ask me about **ASP.NET Core**, gRPC and microservices
+- ⚡ Fun fact: I train calisthenics 💪
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AbdullahOmar20&show_icons=true&locale=en" alt="AbdullahOmar20" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AbdullahOmar20&" alt="AbdullahOmar20" /></p>
-
+<p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdullahOmar20&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=AbdullahOmar20&layout=compact" alt="Top languages" />
+</p>
