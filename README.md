@@ -17,27 +17,31 @@ I build and maintain backend systems on **ASP.NET Core**: microservices, gRPC co
 - 🎄 Solving [Advent of Code](https://github.com/AbdullahOmar20/advent-of-code-2026) in C#
 - 🔭 Tinkering with a [WebAssembly compiler](https://github.com/AbdullahOmar20/WACompiler) in TypeScript
 
-## 📦 Selected projects
+## 📌 Pinned projects
 
 | Project | What it is | Stack |
 |---|---|---|
 | [FitNet](https://github.com/AbdullahOmar20/FitNet) | E-commerce REST API with clean architecture, Generic Repository, Specification and Unit of Work patterns | ASP.NET, EF Core, SQLite, Redis |
-| [PlatformService](https://github.com/AbdullahOmar20/PlatformService) | Microservices practice project | C#, .NET |
-| [GradProject](https://github.com/AbdullahOmar20/GradProject) | Graduation project: PC-build recommendation system | ASP.NET + Python |
-| [SiganlRChatAPP](https://github.com/AbdullahOmar20/SiganlRChatAPP) | Real-time chat app | ASP.NET Core, SignalR |
-| [Countries](https://github.com/AbdullahOmar20/Countries) | Country and citizen management, built test-first | ASP.NET MVC, xUnit |
-| [StockApp](https://github.com/AbdullahOmar20/StockApp) | US stock dashboard using the Finnhub API | ASP.NET Core MVC |
+| [GradProject](https://github.com/AbdullahOmar20/GradProject) | Graduation project backend: PC-build recommendation API | ASP.NET + Python |
+| [Recommendation-System-GradProj](https://github.com/AbdullahOmar20/Recommendation-System-GradProj) | Recommends the best PC builds for a user's preferences and budget | Python, Jupyter |
+| [WACompiler](https://github.com/AbdullahOmar20/WACompiler) | WebAssembly compiler (work in progress) | TypeScript |
+| [gator](https://github.com/AbdullahOmar20/gator) | RSS feed aggregator CLI | Go, PostgreSQL |
+| [Pokedex](https://github.com/AbdullahOmar20/Pokedex) | Interactive Pokédex CLI backed by the PokéAPI | Go |
 
 ## 🛠️ Tech
 
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt=".NET" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
 <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="SQL Server" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="Kafka" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
