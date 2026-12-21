@@ -15,18 +15,18 @@ I build and maintain backend systems on **ASP.NET Core**: microservices, gRPC co
 
 - 🐹 Learning **Go** through [Boot.dev](https://boot.dev). Projects: [Gator](https://github.com/AbdullahOmar20/gator), [Pokedex](https://github.com/AbdullahOmar20/Pokedex), [Chirpy](https://github.com/AbdullahOmar20/Chirpy), plus pub/sub with RabbitMQ, CI/CD and [Kubernetes](https://github.com/AbdullahOmar20/kubernetes-starter)
 - 🎄 Solving [Advent of Code](https://github.com/AbdullahOmar20/advent-of-code-2026) in C#
-- 🔭 Tinkering with a [WebAssembly compiler](https://github.com/AbdullahOmar20/WACompiler) in TypeScript
+- 🔭 Building a [small language that compiles to WebAssembly](https://github.com/AbdullahOmar20/WACompiler) in TypeScript
 
 ## 📌 Pinned projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [FitNet](https://github.com/AbdullahOmar20/FitNet) | E-commerce REST API with clean architecture, Generic Repository, Specification and Unit of Work patterns | ASP.NET, EF Core, SQLite, Redis |
-| [GradProject](https://github.com/AbdullahOmar20/GradProject) | Graduation project backend: PC-build recommendation API | ASP.NET + Python |
-| [Recommendation-System-GradProj](https://github.com/AbdullahOmar20/Recommendation-System-GradProj) | Recommends the best PC builds for a user's preferences and budget | Python, Jupyter |
-| [WACompiler](https://github.com/AbdullahOmar20/WACompiler) | WebAssembly compiler (work in progress) | TypeScript |
-| [gator](https://github.com/AbdullahOmar20/gator) | RSS feed aggregator CLI | Go, PostgreSQL |
-| [Pokedex](https://github.com/AbdullahOmar20/Pokedex) | Interactive Pokédex CLI backed by the PokéAPI | Go |
+| [FitNet](https://github.com/AbdullahOmar20/FitNet) | E-commerce REST API and Angular client. Clean architecture (API, Core, Infrastructure) with Generic Repository, Specification and Unit of Work patterns, JWT auth and Redis basket | ASP.NET, EF Core, SQLite, Redis, Angular, Docker |
+| [GradProject](https://github.com/AbdullahOmar20/GradProject) | Graduation project backend: ASP.NET Core API for PC components with Identity/JWT auth, email OTP password reset and Swagger docs | .NET 8, EF Core, SQL Server |
+| [Recommendation-System-GradProj](https://github.com/AbdullahOmar20/Recommendation-System-GradProj) | Flask service that recommends PC builds for a budget using content-based filtering over component datasets | Python, scikit-learn, Flask |
+| [WACompiler](https://github.com/AbdullahOmar20/WACompiler) | A lightweight programming language that compiles to WebAssembly (WASM) (work in progress) | TypeScript, WebAssembly, Jest |
+| [gator](https://github.com/AbdullahOmar20/gator) | RSS feed aggregator CLI: follow feeds, collect posts and fuzzy-search them from the terminal | Go, PostgreSQL, sqlc, goose |
+| [Pokedex](https://github.com/AbdullahOmar20/Pokedex) | Interactive Pokédex REPL over the PokéAPI with an in-memory cache and a catch mechanic | Go |
 
 ## 🛠️ Tech
 
@@ -44,9 +44,6 @@ I build and maintain backend systems on **ASP.NET Core**: microservices, gRPC co
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" width="40" height="40"/>
 </p>
 
 ## 📫 Connect
